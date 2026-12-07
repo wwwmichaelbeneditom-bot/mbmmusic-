@@ -1,0 +1,6 @@
+{
+  "name": "MBM Music",
+  "description": "Moçambique Music Streaming & Subscription App by Michael Mambo",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
